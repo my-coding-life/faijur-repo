@@ -54,11 +54,12 @@ export default function FixedPortfolio() {
 
             {/* Project Cards - আপনি এখানে আপনার প্রজেক্ট যোগ করবেন */}
             {[1, 2, 3, 4].map((item) => (
-              <div
+
+<div
                 key={item}
                 className="flex-shrink-0 w-[350px] md:w-[600px] h-[400px] md:h-[500px] rounded-[2.5rem] glass-card border border-white/10 p-8 flex flex-col justify-between relative group overflow-hidden"
               >
-              
+
                 <div className="absolute inset-0 bg-gradient-to-br from-blue-600/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
 
                 <div className="z-10">
