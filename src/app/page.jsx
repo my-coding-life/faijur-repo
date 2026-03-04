@@ -56,8 +56,9 @@ export default function FixedPortfolio() {
             {[1, 2, 3, 4].map((item) => (
 
 <div
+
                 key={item}
-                
+
 
                 className="flex-shrink-0 w-[350px] md:w-[600px] h-[400px] md:h-[500px] rounded-[2.5rem] glass-card border border-white/10 p-8 flex flex-col justify-between relative group overflow-hidden"
               >
