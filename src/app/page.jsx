@@ -41,7 +41,7 @@ export default function FixedPortfolio() {
       {/* --- Horizontal Scroll Section Start --- */}
       {/* sticky container এর হাইট বাড়ানো হয়েছে যাতে স্ক্রল করার জায়গা পাওয়া যায় */}
       <section ref={scrollRef} className="relative h-[250vh] bg-[#080808]">
-      
+
         <div className="sticky top-0 h-screen flex items-center overflow-hidden">
           <motion.div style={{ x }} className="flex gap-10 px-6 lg:px-24">
 
@@ -58,6 +58,7 @@ export default function FixedPortfolio() {
                 key={item}
                 className="flex-shrink-0 w-[350px] md:w-[600px] h-[400px] md:h-[500px] rounded-[2.5rem] glass-card border border-white/10 p-8 flex flex-col justify-between relative group overflow-hidden"
               >
+              
                 <div className="absolute inset-0 bg-gradient-to-br from-blue-600/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
 
                 <div className="z-10">
